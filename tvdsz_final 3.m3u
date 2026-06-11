@@ -1,0 +1,26 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="Sports",TOD SPORT 1 UHD
+http://ottptn.xyz:80/live/00:1A:79:B9:72:36/0/101.ts
+#EXTINF:-1 group-title="Sports",beIN SPORTS Premium 1
+http://ottptn.xyz:80/live/00:1A:79:B9:72:36/0/102.ts
+#EXTINF:-1 group-title="Sports",Alwan Sport HD
+http://ottptn.xyz:80/live/00:1A:79:B9:72:36/0/103.ts
+#EXTINF:-1 group-title="Sports",SSC SPORTS 1 HD
+http://ottptn.xyz:80/live/00:1A:79:B9:72:36/0/104.ts
+#EXTINF:-1 group-title="Iraqi Channels",قناة العراقية الإخبارية
+http://ottptn.xyz:80/live/00:1A:79:B9:72:36/0/201.ts
+#EXTINF:-1 group-title="Iraqi Channels",الشرقية نيوز
+http://ottptn.xyz:80/live/00:1A:79:B9:72:36/0/202.ts
+#EXTINF:-1 group-title="Iraqi Channels",دجلة الفضائية
+http://ottptn.xyz:80/live/00:1A:79:B9:72:36/0/203.ts
+#EXTINF:-1 group-title="Iraqi Channels",UTV العراق
+http://ottptn.xyz:80/live/00:1A:79:B9:72:36/0/204.ts
+#EXTINF:-1 group-title="News Channels",الجزيرة الإخبارية
+http://ottptn.xyz:80/live/00:1A:79:B9:72:36/0/301.ts
+#EXTINF:-1 group-title="News Channels",العربية الحدث
+http://ottptn.xyz:80/live/00:1A:79:B9:72:36/0/302.ts
+#EXTINF:-1 group-title="Entertainment",MBC 1 HD
+http://ottptn.xyz:80/live/00:1A:79:B9:72:36/0/401.ts
+#EXTINF:-1 group-title="Entertainment",OSN Cinema
+http://ottptn.xyz:80/live/00:1A:79:B9:72:36/0/402.ts
